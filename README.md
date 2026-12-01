@@ -22,4 +22,7 @@ The numerical model showed agreement with analytical solutions for both straight
 
 See the [notebook](interactive_magnetic_fields.ipynb) for a detailed walkthrough of the numerical model, accuracy tests, and development of the interactive visualization. The numerical calculations can be run without external datasets. The interactive VPython visualizations may require additional setup and may not run reliably across different browsers and Jupyter environments. Video demonstrations are provided below.
 
-[Watch video demonstrations of the interactive prototype.](https://anikanath.com/interactive-simulation-of-magnetic-fields-for-electromagnetism-education/)
+**Video Demonstrations**
+
+[Interactive magnetic field visualization](https://drive.google.com/file/d/1S1wMURClwI3zMsrm7HJV-QdpFr0HIoIP/view?usp=sharing)
+[Full demonstration using the original Jupyter notebook](https://drive.google.com/file/d/1-xjZddWCyANWUu-EiN76nD3jHK4OYu-2/view?usp=sharing)
