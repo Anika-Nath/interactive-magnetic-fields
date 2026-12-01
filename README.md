@@ -25,4 +25,5 @@ See the [notebook](interactive_magnetic_fields.ipynb) for a detailed walkthrough
 ## Video Demonstrations
 
 [Interactive magnetic field visualization](https://drive.google.com/file/d/1S1wMURClwI3zMsrm7HJV-QdpFr0HIoIP/view?usp=sharing)
+
 [Full demonstration using the original Jupyter notebook](https://drive.google.com/file/d/1-xjZddWCyANWUu-EiN76nD3jHK4OYu-2/view?usp=sharing)
