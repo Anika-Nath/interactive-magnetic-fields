@@ -1,0 +1,4 @@
+notebook
+numpy
+vpython
+# Interactive rendering may require a compatible Python/Jupyter/browser environment.
