@@ -4,7 +4,7 @@ This notebook contains version 9 of the code I developed for an interactive magn
 
 It includes numerical magnetic field calculations, interactive wire drawing, and visualization of individual and total magnetic field contributions.
 
-Unrelated course material was removed, and minor documentation edits were made with AI assistance for public sharing. The original computational logic and code structure were retained.
+I removed unrelated course material and used AI to make minor documentation edits before sharing the notebook. The code itself is largely unchanged.
 
 The notebook requires NumPy, VPython, and a compatible Jupyter environment.
 
